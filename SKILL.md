@@ -2,9 +2,10 @@
 slug: chain-revenue-playbook
 displayName: 连锁餐饮营收治理方法论
 summary: 连锁餐饮营收数据治理与可视化驾驶舱的方法论知识库：计费规则推导、口径隔离、账务勾稽、订单级匹配、数据清洗、驾驶舱构建与成本可控利润模型规则。
-version: 1.0.1
+version: 1.0.2
 author: WorkBuddy 用户
 license: MIT
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/867997/4caa28a0aae6426b8cef32597de2500b.png
 
 name: chain-revenue-playbook
 description: 连锁餐饮多平台营收数据治理与可视化驾驶舱的方法论知识库。当需要核对 POS 与外部外卖平台（美团外卖、淘宝闪购、京东外卖等）的营收差异、推导计费恒等式、建立口径隔离与账务勾稽、做订单级反推匹配、清洗 POS 与平台报表，或构建带全局联动与多级下钻的单文件 HTML 数据驾驶舱时使用。本 Skill 只提供方法论、规则与决策流程，不含可执行脚本；所有示例均为测试品牌与示意数据。
