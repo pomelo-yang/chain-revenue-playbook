@@ -14,4 +14,4 @@ skillhub install chain-revenue-playbook
 
 ## 版本
 
-1.0.1
+1.0.2
